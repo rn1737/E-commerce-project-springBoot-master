@@ -230,3 +230,10 @@ Your support helps improve visibility and motivates future maintenance.
 <div align="center">
   <sub>Built as a college project · Grown into a community resource · Maintained with ❤️</sub>
 </div>
+
+
+## New Product Feature
+
+Developer: Ritesh
+Feature: New Product API
+Status: In Progress
