@@ -70,3 +70,4 @@ public class HibernateConfiguration {
         return transactionManager;
     }   
 }
+return z;
