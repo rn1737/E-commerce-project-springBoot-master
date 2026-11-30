@@ -71,3 +71,5 @@ public class HibernateConfiguration {
     }   
 }
 return z;
+
+return os;
